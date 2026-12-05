@@ -1,0 +1,2045 @@
+{
+	"USA": {
+		"Synewave": {
+			"[SW 017] Chris Sattinger - Thinkless Thoughts": {
+				"B2": {
+					"All Is Forgiven, Please Come Home": ["mp3"]
+				},
+				"A1": {
+					"Butterfly Skull": ["mp3"]
+				},
+				"B1": {
+					"Tantric Fish Emulation": ["mp3"]
+				}
+			}
+		},
+		"Plastic City America": {
+			"[PLACUS 022] Feral - Psychic Driving": {
+				"A1": {
+					"Psychic Driving (Wamdue Remix)": ["wav", "mp3"]
+				},
+				"B1": {
+					"Psychic Driving": ["wav", "mp3"]
+				},
+				"A2": {
+					"TSK": ["wav", "mp3"]
+				},
+				"B2": {
+					"Borderlands": ["wav", "mp3"]
+				}
+			}
+		},
+		"context": {
+			"[TEXT 008] Ben Nevile - Vancouver And Fairfield": {
+				"B1": {
+					"Littlebabies": ["mp3"]
+				},
+				"A2": {
+					"Tip": ["mp3"]
+				},
+				"B2": {
+					"Ptr": ["mp3"]
+				},
+				"A1": {
+					"Awshashen": ["mp3"]
+				}
+			}
+		},
+		"Upstairs Asylum Recordings": {
+			"[UAR 009] The Sundowners EP": {
+				"B1": {
+					"Stefan Ringer - You Know": ["mp3"]
+				},
+				"A1": {
+					"Felipe Gordon - Find Yourself In Others": ["mp3"]
+				},
+				"B2": {
+					"Deepset - U Got Dat": ["mp3"]
+				},
+				"A2": {
+					"Felipe Gordon - I\u2019m A Jazz Cat": ["mp3"]
+				}
+			},
+			"[UAR 001] Norm Talley, Moodymann, Omar S - Det-313-EP": {
+				"A": {
+					"Omar S - Muggy Detroit Heat": ["wav", "mp3"]
+				},
+				"B": {
+					"Norm Talley, Moodymann feat. Charlotte OC - Jus Hangin (mashed up by D'Julz)": [
+						"wav",
+						"mp3"
+					]
+				}
+			},
+			"[UAR 003] Norm Talley - Tracks From The Asylum 2": {
+				"B2": {
+					"Digital XTC (Detroit Mix)": ["wav", "mp3"]
+				},
+				"A1": {
+					"Gonna Luv U": ["wav", "mp3"]
+				},
+				"B1": {
+					"In Your Soulz": ["wav", "mp3"]
+				},
+				"A2": {
+					"Detroit Dubz": ["wav", "mp3"]
+				}
+			}
+		},
+		"Nu Groove Records": {
+			"[NG 052] Major Problems - The Effects Can Last Forever": {
+				"B1": {
+					"The Rush (Freakout Mix)": ["wav", "mp3"]
+				},
+				"A1": {
+					"Overdose (The Final Trip)": ["wav", "mp3"]
+				},
+				"A2": {
+					"Flashbacks (Version)": ["wav", "mp3"]
+				},
+				"B2": {
+					"Paranoia (The Bad Trip)": ["wav", "mp3"]
+				}
+			}
+		},
+		"Underground Quality": {
+			"[UQ 053] DJ Jus-Ed - Dum Jams": {
+				"A": {
+					"Dum Jams (Dum Jams Detox)": ["mp3"]
+				},
+				"B": {
+					"Dum Jams (Dum Jam Techno Fuck)": ["mp3"]
+				}
+			}
+		},
+		"Incienso": {
+			"[INC 017] DJ Python - Club Sentimientos Vol 2": {
+				"B2": {
+					"Club Sentimiental Vol Three": ["wav", "mp3"]
+				},
+				"A1": {
+					"Angel": ["wav", "mp3"]
+				},
+				"B1": {
+					"TMMD (IMMMD)": ["wav", "mp3"]
+				}
+			}
+		},
+		"Tektite Recordings": {
+			"[TITE 010] Convextion - Venus In Spurs": {
+				"A": {
+					"Venus In Spurs": ["wav", "mp3"]
+				},
+				"B": {
+					"Crawling And Hungry": ["wav", "mp3"]
+				}
+			}
+		},
+		"Pacific House Brand": {
+			"[PHB 002] Lance DeSardi - Fire Hydrant": {
+				"A": {
+					"Fire Hydrant": ["mp3"]
+				},
+				"B": {
+					"The Mist Of My Disorientation": ["mp3"]
+				}
+			}
+		},
+		"Metamerism": {
+			"[MTA 007] Nev - Deep Beep": {
+				"A2": {
+					"Deep Beep (How Deep Can You Sleep?)": ["wav", "mp3"]
+				},
+				"A1": {
+					"Deep Beep (How Deep Can You Creep?)": ["wav", "mp3"]
+				},
+				"B": {
+					"Deep Beep (How Deep Can You Bleep?)": ["wav", "mp3"]
+				}
+			}
+		},
+		"Eightball Records": {
+			"[EB 030] The African Dream - The African Dream": {
+				"A1": {
+					"All The Same Family": ["wav", "mp3"]
+				},
+				"B1": {
+					"Jazz Impressions": ["wav", "mp3"]
+				},
+				"C1": {
+					"African Dreams": ["wav", "mp3"]
+				},
+				"A2": {
+					"Your In My Soul": ["wav", "mp3"]
+				},
+				"B2": {
+					"Young & Free": ["wav", "mp3"]
+				},
+				"D2": {
+					"Makin' A Living": ["wav", "mp3"]
+				},
+				"D1": {
+					"African Spirits": ["wav", "mp3"]
+				},
+				"C2": {
+					"Black Thoughts": ["wav", "mp3"]
+				}
+			}
+		},
+		"Mixmode Recordings": {
+			"[MM 009] Delano Smith - Direct Drive : My Life": {
+				"B": {
+					"My Life": ["mp3"]
+				},
+				"A": {
+					"Direct Drive": ["mp3"]
+				}
+			}
+		},
+		"Wallshaker Music": {
+			"[WMAC 010] DJ E. Dubb - Disconnected EP": {
+				"B1": {
+					"Disconnected (Inbetween DJs Mix)": ["mp3"]
+				},
+				"A1": {
+					"Disconnected (Original Mix)": ["mp3"]
+				},
+				"A2": {
+					"Shadow Boxin'": ["mp3"]
+				}
+			}
+		},
+		"Trax Records": {
+			"[TX 141] William S - I'll Never Let You Go": {
+				"A": {
+					"I'll Never Let You Go (Vocal Mix)": ["wav", "mp3"]
+				},
+				"B": {
+					"I'll Never Let You Go (Instrumental Mix)": ["wav", "mp3"]
+				}
+			}
+		},
+		"Panhandle Records": {
+			"[PHR 015] Mark Farina - Landscape EP": {
+				"A1": {
+					"Dans La Voiture": ["wav", "mp3"]
+				},
+				"B3": {
+					"Chik 'N' Stu": ["wav", "mp3"]
+				},
+				"B4": {
+					"Western Addition": ["wav", "mp3"]
+				},
+				"A2": {
+					"Listen": ["wav", "mp3"]
+				}
+			}
+		},
+		"Down Low Music": {
+			"[dL 003] Plastic Sleeves - Messages From Machines": {
+				"B3": {
+					"Voyage Home": ["mp3"]
+				},
+				"B2": {
+					"Going Deep": ["mp3"]
+				},
+				"A2": {
+					"Message": ["mp3"]
+				},
+				"B1": {
+					"Cybernetic Properties": ["mp3"]
+				},
+				"A1": {
+					"Channel One": ["mp3"]
+				},
+				"A3": {
+					"Defragment": ["mp3"]
+				}
+			}
+		}
+	},
+	"Sweden": {
+		"Plumphouse Records": {
+			"[PLUMP 014] Bob Brewthbaker - Confused": {
+				"A2": {
+					"Afterhour": ["mp3"]
+				},
+				"B1": {
+					"Guru Is Getting Married": ["mp3"]
+				},
+				"B2": {
+					"Keep 'n Give": ["mp3"]
+				},
+				"A1": {
+					"I Made The Music": ["mp3"]
+				}
+			}
+		},
+		"Svek": {
+			"[SK 014] Mr. James Barth - Huigh Society": {
+				"B2": {
+					"Hold Still": ["mp3"]
+				},
+				"A1": {
+					"Smooth Talkin'": ["mp3"]
+				},
+				"B1": {
+					"workin' The Truth": ["mp3"]
+				}
+			}
+		}
+	},
+	"France": {
+		"Radikal Groov Records": {
+			"[RKG 002] Subliminal Experiments - Love Paris! EP": {
+				"A1": {
+					"Sea Of Love...": ["mp3"]
+				},
+				"B1": {
+					"Seeds Of Love": ["mp3"]
+				},
+				"B2": {
+					"Tribute To Dr. Gra\u0308fenberg": ["mp3"]
+				}
+			}
+		},
+		"Brothers From Different Mothers": {
+			"[BFDM 009] DJ Normal 4 - Mental Command Terror": {
+				"A": {
+					"Transcendental Training Tactics": ["wav", "mp3"]
+				},
+				"B": {
+					"Disillusion Pyramid (ft. Rasputin)": ["wav", "mp3"]
+				}
+			}
+		},
+		"YYK no label": {
+			"Janeret - Stardust": {
+				"B2": {
+					"Lunaris": ["wav", "mp3"]
+				},
+				"A1": {
+					"Stardust": ["wav", "mp3"]
+				},
+				"B3": {
+					"Nova": ["wav", "mp3"]
+				},
+				"A2": {
+					"Horizon": ["wav", "mp3"]
+				},
+				"B1": {
+					"Voyager 1": ["wav", "mp3"]
+				}
+			}
+		},
+		"Acid 909": {
+			"Acid 909 - EP #1": {
+				"B": {
+					"#####": ["wav", "mp3"]
+				},
+				"A": {
+					"@@@": ["wav", "mp3"]
+				}
+			}
+		}
+	},
+	"Belgium": {
+		"Music Man Records": {
+			"[MM 100] Richard B : Steve Rachmad - Superman : Legacy Of The Lost World ": {
+				"A": {
+					"Richard B - Superman": ["wav", "mp3"]
+				},
+				"B": {
+					"Steve Rachmad - Legacy Of The Lost World": ["wav", "mp3"]
+				}
+			},
+			"[MM 106] Sterac Electronics - Keep On Running": {
+				"B2": {
+					"Next Destination (Dub)": ["wav", "mp3"]
+				},
+				"A": {
+					"Keep On Running": ["wav", "mp3"]
+				},
+				"B1": {
+					"Destination Reached": ["wav", "mp3"]
+				}
+			}
+		},
+		"R & S Records": {
+			"[RS 93 018] Outlander - Steal My Love": {
+				"A2": {
+					"Steal My Love (Warm Mix)": ["mp3"]
+				},
+				"A1": {
+					"Steal My Love": ["mp3"]
+				},
+				"B1": {
+					"More Love": ["mp3"]
+				},
+				"B2": {
+					"All I Want": ["mp3"]
+				}
+			}
+		},
+		"Curle": {
+			"[064] Aubrey & Simone Gatto - Spring Sun Blues EP": {
+				"B1": {
+					"No Clouds": ["wav", "mp3"]
+				},
+				"B2": {
+					"Weirdness": ["wav", "mp3"]
+				},
+				"A": {
+					"A051": ["wav", "mp3"]
+				}
+			}
+		}
+	},
+	"Netherlands": {
+		"Staalplaat": {
+			"[ST 058] Muslimgauze - Betrayal": {
+				"01": {
+					"Nabius": ["wav", "mp3"]
+				},
+				"11": {
+					"Jaffa": ["wav", "mp3"]
+				},
+				"09": {
+					"Ramallah": ["wav", "mp3"]
+				},
+				"03": {
+					"Bloodstain": ["wav", "mp3"]
+				},
+				"10": {
+					"Jaffa": ["wav", "mp3"]
+				},
+				"02": {
+					"Bloodstain": ["wav", "mp3"]
+				},
+				"06": {
+					"Nabius": ["wav", "mp3"]
+				},
+				"05": {
+					"Druse": ["wav", "mp3"]
+				},
+				"08": {
+					"Vensarkah": ["wav", "mp3"]
+				},
+				"04": {
+					"Druse": ["wav", "mp3"]
+				},
+				"07": {
+					"Ramallah": ["wav", "mp3"]
+				}
+			}
+		},
+		"Eevo Lute Muzique": {
+			"[EEVO 021] Ballet Mechanique - Embody EP": {
+				"B2": {
+					"Radio Atlantis": ["wav", "mp3"]
+				},
+				"A1": {
+					"Embody": ["wav", "mp3"]
+				},
+				"A2": {
+					"The Third Ear": ["wav", "mp3"]
+				},
+				"B1": {
+					"Evolutionary Entities": ["wav", "mp3"]
+				}
+			}
+		},
+		"Elecktrick Records": {
+			"[TRICK 055] High Screen - Global Error": {
+				"A": {
+					"Hologram": ["mp3"]
+				},
+				"B2": {
+					"Global Error": ["mp3"]
+				},
+				"B1": {
+					"Aufsturz": ["mp3"]
+				}
+			}
+		},
+		"Lucid Records": {
+			"[LI 006] Morphid - Mephisto EP": {
+				"B2": {
+					"Scrape": ["wav", "mp3"]
+				},
+				"A": {
+					"Mephisto": ["wav", "mp3"]
+				},
+				"B1": {
+					"Na Rijp Beraad": ["wav", "mp3"]
+				}
+			}
+		},
+		"Clone": {
+			"The Other People Place Ft. Mystic Tribe A.I. \u2013 Sunday Night Live At The Laptop Cafe": {
+				"A": {
+					"The Other People Place - Sorrow & A Cup Of Joe": ["wav", "mp3"]
+				},
+				"B": {
+					"Mystic Tribe A.I. - Telepathic Seduction": ["wav", "mp3"]
+				}
+			}
+		},
+		"Dekmantel": {
+			"[DKMNTL 067] DJ Python - Derretirse": {
+				"A1": {
+					"Lampara": ["wav", "mp3"]
+				},
+				"A3": {
+					"Cuando": ["wav", "mp3"]
+				},
+				"B3": {
+					"PQ CQ": ["wav", "mp3"]
+				},
+				"B1": {
+					"Espero": ["wav", "mp3"]
+				},
+				"A2": {
+					"Ti\u0301mbrame": ["wav", "mp3"]
+				},
+				"B2": {
+					"Be Si To": ["wav", "mp3"]
+				}
+			}
+		}
+	},
+	"South Korea": {
+		"Junction Forest": {
+			"[SHROOM 006] Inner Lakes - Dark Energy": {
+				"B2": {
+					"Voo2": ["wav", "mp3"]
+				},
+				"A1": {
+					"H2K": ["wav", "mp3"]
+				},
+				"A2": {
+					"Sundown": ["wav", "mp3"]
+				},
+				"B1": {
+					"Dark Energy": ["wav", "mp3"]
+				}
+			}
+		}
+	},
+	"Germany": {
+		"MIDI_bug": {
+			"The Perfect Memory": {
+				"A2": {
+					"Untitled 2": ["wav", "mp3"]
+				},
+				"A1": {
+					"Untitled 1": ["wav", "mp3"]
+				},
+				"B2": {
+					"Untitled 4": ["wav", "mp3"]
+				},
+				"B1": {
+					"Untitled 3": ["wav", "mp3"]
+				}
+			},
+			"[BUG 241] C3D-E & Hashman - Understood": {
+				"A": {
+					"Understood": ["wav", "mp3"]
+				},
+				"B": {
+					"Denoise": ["wav", "mp3"]
+				}
+			}
+		},
+		"International Deejay Gigolo Records": {
+			"[GIGOLO 115] Chris Korda \u2013 The Man Of The Future": {
+				"12": {
+					"Sensitive Data": ["wav", "mp3"]
+				},
+				"02": {
+					"Into The Night": ["wav", "mp3"]
+				},
+				"01": {
+					"This Is Cheese": ["wav", "mp3"]
+				},
+				"09": {
+					"Salt": ["wav", "mp3"]
+				},
+				"04": {
+					"I Like To Watch": ["wav", "mp3"]
+				},
+				"11": {
+					"The Man Of The Future": ["wav", "mp3"]
+				},
+				"10": {
+					"Desire": ["wav", "mp3"]
+				},
+				"08": {
+					"May Queen": ["wav", "mp3"]
+				},
+				"03": {
+					"Nothing": ["wav", "mp3"]
+				},
+				"06": {
+					"Gridlock": ["wav", "mp3"]
+				},
+				"07": {
+					"Bones": ["wav", "mp3"]
+				},
+				"05": {
+					"When It Rains": ["wav", "mp3"]
+				}
+			}
+		},
+		"Workshop": {
+			"[WORKSHOP SPECIAL 004] Seidensticker - 'Scribbled' Lowtec Extended Mixes": {
+				"F2": {
+					"F2": ["wav", "mp3"]
+				},
+				"F1": {
+					"F1": ["wav", "mp3"]
+				},
+				"A1": {
+					"A1": ["wav", "mp3"]
+				},
+				"C1": {
+					"C1": ["wav", "mp3"]
+				},
+				"B1": {
+					"B1": ["wav", "mp3"]
+				},
+				"B2": {
+					"B2": ["wav", "mp3"]
+				},
+				"E1": {
+					"E1": ["wav", "mp3"]
+				},
+				"D2": {
+					"D2": ["wav", "mp3"]
+				},
+				"D1": {
+					"D1": ["wav", "mp3"]
+				}
+			}
+		},
+		"Mu\u0308ller Records": {
+			"[MU\u0308LLER 2008] Korsakov - Deep In Space ": {
+				"B": {
+					"Shake It": ["wav", "mp3"]
+				},
+				"A": {
+					"Deep In Space": ["wav", "mp3"]
+				}
+			}
+		},
+		"Ilian Tape": {
+			"[ISS 002] Skee Mask - ISS002": {
+				"A2": {
+					"Kappelberg Chant": ["wav", "mp3"]
+				},
+				"B2": {
+					"Skreet Lvl Dub": ["wav", "mp3"]
+				},
+				"A1": {
+					"Inti": ["wav", "mp3"]
+				},
+				"B1": {
+					"Routine": ["wav", "mp3"]
+				}
+			}
+		},
+		"Giegling": {
+			"GIEGLING 23 (Vril - Haus)": {
+				"A": {
+					"Haus": ["wav", "mp3"]
+				},
+				"B2": {
+					"Longius Astrum": ["wav", "mp3"]
+				},
+				"B1": {
+					"Riese": ["wav", "mp3"]
+				}
+			}
+		},
+		"WMFREC": {
+			"[WMFRECEP 003] Rawell - Berlin Intern": {
+				"B1": {
+					"Orange Reactor": ["wav", "mp3"]
+				},
+				"A1": {
+					"Berlin Intern": ["wav", "mp3"]
+				},
+				"B2": {
+					"Verkehrsansage": ["wav", "mp3"]
+				},
+				"A2": {
+					"Sample Story": ["wav", "mp3"]
+				}
+			}
+		},
+		"Perlon": {
+			"[PERL 101] Maayan Nidam : Laverne Radix - Split": {
+				"B1": {
+					"Laverne Radix - Queen Of V": ["wav", "mp3"]
+				},
+				"B2": {
+					"Laverne Radix - Queen Of V (Boos Reckless Chicago Mix)": [
+						"wav",
+						"mp3"
+					]
+				},
+				"A2": {
+					"Maayan Nidam - Before Light": ["wav", "mp3"]
+				},
+				"A1": {
+					"Maayan Nidam - Rise Of The Wolves": ["wav", "mp3"]
+				}
+			},
+			"[PERL 010] Superlongevity": {
+				"D1": {
+					"Narcotic Syntax - Merenguerilla": ["wav", "mp3"]
+				},
+				"C2": {
+					"Pantytec - Does Ronda Know?": ["wav", "mp3"]
+				},
+				"C1": {
+					"Pile - World Record Holder": ["wav", "mp3"]
+				},
+				"D2": {
+					"Hombre Ojo - La Musica": ["wav", "mp3"]
+				},
+				"A2": {
+					"Markus Nikolai - Bushes": ["wav", "mp3"]
+				},
+				"B2": {
+					"Ricardo Villalobos - Spritzcussion (RV GM Sample Mix)": [
+						"wav",
+						"mp3"
+					]
+				},
+				"A1": {
+					"Dimbiman - The Early Bird Hype": ["wav", "mp3"]
+				},
+				"B1": {
+					"Benjamin Wild - F(M).com": ["wav", "mp3"]
+				}
+			}
+		},
+		"BOY Records": {
+			"New Scene - Out Of Control II": {
+				"B": {
+					"F 16 Margorpidim": ["wav", "mp3"]
+				},
+				"A": {
+					"The War In Vietname": ["wav", "mp3"]
+				}
+			}
+		},
+		"exlove records": {
+			"Rework - Real Love": {
+				"03": {
+					"This One": ["wav", "mp3"]
+				},
+				"10": {
+					"We Try To": ["wav", "mp3"]
+				},
+				"07": {
+					"Show Me How": ["wav", "mp3"]
+				},
+				"05": {
+					"Nervous": ["wav", "mp3"]
+				},
+				"01": {
+					"Take Me Out": ["wav", "mp3"]
+				},
+				"02": {
+					"Doin It All The Time": ["wav", "mp3"]
+				},
+				"06": {
+					"Never Met You": ["wav", "mp3"]
+				},
+				"08": {
+					"Real Love": ["wav", "mp3"]
+				},
+				"09": {
+					"Boring": ["wav", "mp3"]
+				},
+				"04": {
+					"Stardust": ["wav", "mp3"]
+				}
+			}
+		},
+		"Rewind": {
+			"Ben Nevile - Awshashen": {
+				"B1": {
+					"Ptr": ["mp3"]
+				},
+				"B2": {
+					"Tip": ["mp3"]
+				},
+				"A1": {
+					"Awshashen": ["mp3"]
+				}
+			}
+		},
+		"Kling Klang": {
+			"Kraftwerk - Computerwelt": {
+				"B1": {
+					"Computer Liebe": ["wav", "mp3"]
+				},
+				"A2": {
+					"Taschenrechner": ["wav", "mp3"]
+				},
+				"B3": {
+					"It\u2019s More Fun to Compute": ["wav", "mp3"]
+				},
+				"A3": {
+					"Nummern": ["wav", "mp3"]
+				},
+				"A1": {
+					"Computerwelt": ["wav", "mp3"]
+				},
+				"B2": {
+					"Heimcomputer": ["wav", "mp3"]
+				},
+				"A4": {
+					"Computerwelt 2": ["wav", "mp3"]
+				}
+			}
+		},
+		"Forum": {
+			"[FORUM 002] Vril - Torus": {
+				"C1": {
+					"Torus XXXII": ["wav", "mp3"]
+				},
+				"A3": {
+					"Torus IV": ["wav", "mp3"]
+				},
+				"D3": {
+					"Taurus": ["wav", "mp3"]
+				},
+				"D1": {
+					"DCCXLV.DCCCLXXXVI.XV": ["wav", "mp3"]
+				},
+				"A1": {
+					"Prolog": ["wav", "mp3"]
+				},
+				"C2": {
+					"Torus LXIV": ["wav", "mp3"]
+				},
+				"D4": {
+					"Epilog": ["wav", "mp3"]
+				},
+				"B2": {
+					"Torus XVI": ["wav", "mp3"]
+				},
+				"B1": {
+					"Torus VIII": ["wav", "mp3"]
+				},
+				"A2": {
+					"Torus II": ["wav", "mp3"]
+				},
+				"D2": {
+					"Torus CXXVIII": ["wav", "mp3"]
+				}
+			}
+		},
+		"Lofile": {
+			"[LFR 005] Marbod - Faces": {
+				"A1": {
+					"Faces": ["mp3"]
+				},
+				"A2": {
+					"Plus 2.1": ["mp3"]
+				},
+				"B1": {
+					"Avo": ["mp3"]
+				},
+				"B2": {
+					"Plus2.1 (Johannes Beck Remix)": ["mp3"]
+				}
+			}
+		},
+		"Spinning Wheel Records": {
+			"[SW EP 1005] Space Clique - Celestial Blues EP": {
+				"A1": {
+					"Celestial Blues (Buscemi Remix)": ["wav", "mp3"]
+				},
+				"B1": {
+					"Celestial Blues (Zero Crossing Remix)": ["wav", "mp3"]
+				},
+				"A2": {
+					"Celestial Blues (BTO Spider The Essence Of Life Mix)": ["wav", "mp3"]
+				},
+				"B2": {
+					"Celestial Blues (Space Clique Original Mix)": ["wav", "mp3"]
+				}
+			}
+		},
+		"Rhythm & Sound": {
+			"[RSD 001] Rhythm & Sound - Rhythm & Sound ": {
+				"2": {
+					"Trace": ["wav", "mp3"]
+				},
+				"8": {
+					"Carrier": ["wav", "mp3"]
+				},
+				"10": {
+					"Imprint": ["wav", "mp3"]
+				},
+				"1": {
+					"No Partial": ["wav", "mp3"]
+				},
+				"7": {
+					"Roll Off": ["wav", "mp3"]
+				},
+				"4": {
+					"Distance": ["wav", "mp3"]
+				},
+				"5": {
+					"Smile (ft. Savage)": ["wav", "mp3"]
+				},
+				"9": {
+					"Range": ["wav", "mp3"]
+				},
+				"3": {
+					"Mango Drive": ["wav", "mp3"]
+				},
+				"6": {
+					"Outward": ["wav", "mp3"]
+				}
+			}
+		},
+		"Playhouse": {
+			"[PLAY 066] Rework - Fall Right Now": {
+				"C2": {
+					"Amoureuse": ["wav", "mp3"]
+				},
+				"A2": {
+					"Not Quite Like Any Other": ["wav", "mp3"]
+				},
+				"D2": {
+					"Affaire Classee": ["wav", "mp3"]
+				},
+				"B3": {
+					"Explain Our Sync": ["wav", "mp3"]
+				},
+				"C1": {
+					"Loin De Moi": ["wav", "mp3"]
+				},
+				"B1": {
+					"October Love Song": ["wav", "mp3"]
+				},
+				"B2": {
+					"I Think You Think": ["wav", "mp3"]
+				},
+				"D1": {
+					"What You Want": ["wav", "mp3"]
+				},
+				"A1": {
+					"You're So Just Just": ["wav", "mp3"]
+				},
+				"D3": {
+					"Anyway I Know You": ["wav", "mp3"]
+				}
+			}
+		},
+		"Maurizio": {
+			"[M 003] Maurizio - Domina": {
+				"A": {
+					"Domina (Maurizio Mix)": ["wav", "mp3"]
+				},
+				"B": {
+					"Domina (C.Craig's Mind Mix)": ["wav", "mp3"]
+				}
+			}
+		},
+		"SUED": {
+			"[SUE 030] SVN - Dub Cafe": {
+				"B1": {
+					"Dub 2": ["wav", "mp3"]
+				},
+				"A2": {
+					"Dub Cafe": ["wav", "mp3"]
+				},
+				"B2": {
+					"Dub 3": ["wav", "mp3"]
+				},
+				"A1": {
+					"Dub 1": ["wav", "mp3"]
+				}
+			}
+		},
+		"Cool Mom Records": {
+			"[CLM 001] The Waves - ma\u0304ya\u0304": {
+				"B3": {
+					"Into You": ["mp3"]
+				},
+				"B2": {
+					"Drive": ["mp3"]
+				},
+				"A3": {
+					"Today": ["mp3"]
+				},
+				"B1": {
+					"It Hurts Me": ["mp3"]
+				},
+				"A1": {
+					"I'm Still Here": ["mp3"]
+				},
+				"A2": {
+					"Keep Praying": ["mp3"]
+				}
+			}
+		},
+		"My King Is Light": {
+			"[MKIL 006] Melchior Productions Ltd - Alpha And Omega EP": {
+				"B": {
+					"Path Of Life": ["wav", "mp3"]
+				},
+				"A": {
+					"Feeling": ["wav", "mp3"]
+				}
+			}
+		},
+		"Seekers": {
+			"[SEEKERS 006] AC$ - Into The Red": {
+				"B1": {
+					"- Preface": ["wav", "mp3"]
+				},
+				"B2": {
+					"- Dr. Rot": ["wav", "mp3"]
+				},
+				"C1": {
+					"- We're Off (Seekers Edit)": ["wav", "mp3"]
+				},
+				"C2": {
+					"- Postponed": ["wav", "mp3"]
+				},
+				"D1": {
+					"- Return": ["wav", "mp3"]
+				},
+				"A1": {
+					"- Brick By Brick": ["wav", "mp3"]
+				},
+				"A2": {
+					"- Muttons (Seekers Edit)": ["wav", "mp3"]
+				}
+			}
+		},
+		"Acting Press": {
+			"[PRESS 014] F7 - Lost In Flower": {
+				"A2": {
+					"My Cloud Is A House": ["wav", "mp3"]
+				},
+				"D1": {
+					"Dots Are Deceiving": ["wav", "mp3"]
+				},
+				"D2": {
+					"Freeze": ["wav", "mp3"]
+				},
+				"F2": {
+					"Gasoline Rainbows": ["wav", "mp3"]
+				},
+				"C3": {
+					"Soapy Hyper Cube": ["wav", "mp3"]
+				},
+				"A1": {
+					"Picatrix": ["wav", "mp3"]
+				},
+				"E1": {
+					"Icarus": ["wav", "mp3"]
+				},
+				"C2": {
+					"Shooting Rulers": ["wav", "mp3"]
+				},
+				"A3": {
+					"N-Dimensioonal": ["wav", "mp3"]
+				},
+				"E2": {
+					"Aion": ["wav", "mp3"]
+				},
+				"F1": {
+					"Faces In The Dark": ["wav", "mp3"]
+				},
+				"B3": {
+					"Four Corners": ["wav", "mp3"]
+				},
+				"B2": {
+					"Cop Computer": ["wav", "mp3"]
+				},
+				"C1": {
+					"Phantom": ["wav", "mp3"]
+				},
+				"B1": {
+					"9751502 (Hastings Mix)": ["wav", "mp3"]
+				}
+			}
+		},
+		"Urban Tracks": {
+			"Wamdue Project - Where Do We Go?": {
+				"B1": {
+					"- Where Do We Go? (Anthony Teasdale Mix)": ["wav", "mp3"]
+				},
+				"A2": {
+					"- Where Do We Go? (Original Mix)": ["wav", "mp3"]
+				},
+				"A1": {
+					"- Where Do We Go? (Armand's Last Hustle In Paris Mix)": [
+						"wav",
+						"mp3"
+					]
+				},
+				"B2": {
+					"- Where Do We Go? (WYCA Men Mix)": ["wav", "mp3"]
+				}
+			}
+		},
+		"Meander": {
+			"[MEANDER 020.1] Ion Ludwig : Vlad Caia - Family Jubilee II": {
+				"B": {
+					"Vlad Caia - Slowsetup": ["wav", "mp3"]
+				},
+				"A": {
+					"Ion Ludwig - Mitad Del Mundo": ["wav", "mp3"]
+				}
+			}
+		},
+		"Polyester Recordings": {
+			"[POLY 2004] Pascal Leroc - Viper Lounge": {
+				"A1": {
+					"Viper Lounge": ["wav", "mp3"]
+				},
+				"B2": {
+					"Small Planet": ["wav", "mp3"]
+				},
+				"B1": {
+					"Sweet Weed": ["wav", "mp3"]
+				}
+			},
+			"[POLY 2005] E-Jam - Untitled": {
+				"A1": {
+					"Flow": ["wav", "mp3"]
+				},
+				"B1": {
+					"Wave": ["wav", "mp3"]
+				},
+				"B2": {
+					"Organic": ["wav", "mp3"]
+				}
+			}
+		},
+		"Cabinet Records": {
+			"[CAB 020] Cabinet Records Allstars": {
+				"A2": {
+					"Cab Drivers - Sunflash": ["wav", "mp3"]
+				},
+				"A1": {
+					"Daniel Paul - Outa Space": ["wav", "mp3"]
+				},
+				"B1": {
+					"Honesty - Kareen": ["wav", "mp3"]
+				}
+			}
+		},
+		"Kann Records": {
+			"[KANN 011] Traumprinz - Paradise With A Lobotomy": {
+				"B2": {
+					"Feel": ["wav", "mp3"]
+				},
+				"B1": {
+					"Love Yeah": ["wav", "mp3"]
+				},
+				"A": {
+					"Big Baby Jesus": ["wav", "mp3"]
+				}
+			}
+		},
+		"Basic Channel": {
+			"[BC 004] Basic Channel - Q1.1": {
+				"B1": {
+					"Q1.1:III": ["wav", "mp3"]
+				},
+				"A2": {
+					"Q1.1:II": ["wav", "mp3"]
+				},
+				"B2": {
+					"Q1.1:IIII": ["wav", "mp3"]
+				},
+				"A1": {
+					"Q1.1:I": ["wav", "mp3"]
+				}
+			}
+		}
+	},
+	"Ireland": {
+		"Ork Recordings": {
+			"[ORK 001] Mighty Fish - Culture Bug": {
+				"B2": {
+					"Bug Culture (Mighty Quark Mix)": ["wav", "mp3"]
+				},
+				"B1": {
+					"Bug Culture": ["wav", "mp3"]
+				},
+				"A2": {
+					"Culture Bug (Fish Go Deep Mix)": ["wav", "mp3"]
+				},
+				"A1": {
+					"Culture Bug": ["wav", "mp3"]
+				}
+			}
+		}
+	},
+	"Japan": {
+		"CABARET Recordings": {
+			"[CABARET 012] Spacetravel - Axiom EP": {
+				"A2": {
+					"Change Planet Stacion": ["wav", "mp3"]
+				},
+				"B1": {
+					"Spirit": ["wav", "mp3"]
+				},
+				"B2": {
+					"Ankor Wat": ["wav", "mp3"]
+				},
+				"A1": {
+					"Axiom": ["wav", "mp3"]
+				}
+			}
+		}
+	},
+	"UK": {
+		"Kombination Research": {
+			"[KRE 002] Abstract Thought - Hypothetical Situations": {
+				"C2": {
+					"Solar Pulse": ["wav", "mp3"]
+				},
+				"B1": {
+					"Synchronised Dimensions": ["wav", "mp3"]
+				},
+				"B2": {
+					"Me Want Woman's Punani": ["wav", "mp3"]
+				},
+				"A": {
+					"Bermuda Triangle": ["wav", "mp3"]
+				},
+				"C1": {
+					"Consequences of Cloning": ["wav", "mp3"]
+				},
+				"D": {
+					"Galactic Rotation": ["wav", "mp3"]
+				}
+			}
+		},
+		"Furthur Electronix": {
+			"[FE 001] Analog~1 - Elements EP": {
+				"A1": {
+					"Drift": ["wav", "mp3"]
+				},
+				"A2": {
+					"Arpeggiator (Reduced)": ["wav", "mp3"]
+				},
+				"B2": {
+					"Mute": ["wav", "mp3"]
+				},
+				"B1": {
+					"Echoic": ["wav", "mp3"]
+				}
+			}
+		},
+		"Rephlex": {
+			"Baby Ford - Normal Re": {
+				"A": {
+					"Normal (Is It Normal? Club Mix)": ["wav", "mp3"]
+				},
+				"AA2": {
+					"Normal (Sashay Mix)": ["wav", "mp3"]
+				},
+				"AA1": {
+					"Normal (Blown Back Mix)": ["wav", "mp3"]
+				}
+			}
+		},
+		"Tronik": {
+			"[TRONIK 004] Straylight - Fire It Up": {
+				"B2": {
+					"Nitrogen": ["wav", "mp3"]
+				},
+				"A1": {
+					"Fire It Up": ["wav", "mp3"]
+				},
+				"B1": {
+					"Ouch": ["wav", "mp3"]
+				}
+			}
+		},
+		"London Housing Benefit": {
+			"[LHB 013]  Sound Of The Suburbs - Beautifly": {
+				"A1": {
+					"Beautifly": ["wav", "mp3"]
+				},
+				"B1": {
+					"All You Need": ["wav", "mp3"]
+				}
+			}
+		},
+		"Faber & Faber": {
+			"[FAB 003] Dayglo Maradona -  Rock Section": {
+				"A": {
+					"Rock Section (Original Mix)": ["wav", "mp3"]
+				},
+				"B": {
+					"Rock Section (Remix)": ["wav", "mp3"]
+				}
+			}
+		},
+		"Headspace Recordings (UK)": {
+			"[HS 009] CiM - Series Two": {
+				"B3": {
+					"Edit Micro Tune": ["wav", "mp3"]
+				},
+				"B2": {
+					"View 91 Fill": ["wav", "mp3"]
+				},
+				"A2": {
+					"Soft Rain": ["wav", "mp3"]
+				},
+				"B1": {
+					"Factory Preset One": ["wav", "mp3"]
+				},
+				"A1": {
+					"Bias": ["wav", "mp3"]
+				}
+			}
+		},
+		"Craigie Knowes": {
+			"[CKNOWEP 019] Dawl - Time To Throw Down EP": {
+				"A2": {
+					"Drop It": ["wav", "mp3"]
+				},
+				"A1": {
+					"Let's Go": ["wav", "mp3"]
+				},
+				"B1": {
+					"Heavyweight": ["wav", "mp3"]
+				},
+				"B2": {
+					"Overdub": ["wav", "mp3"]
+				}
+			}
+		},
+		"Island Hopper Recordings": {
+			"[IH 002] Island Hopper Volume 2": {
+				"A2": {
+					"The New Aluminists - Triplex": ["wav", "mp3"]
+				},
+				"B1": {
+					"Scoper & T-Bone - The Sound": ["mp3"]
+				},
+				"A1": {
+					"Scoper & Bubba - Bending The Truth": ["mp3"]
+				},
+				"B2": {
+					"Bellcrash - Inside": ["mp3"]
+				}
+			}
+		},
+		"Astral Industries": {
+			"[AI 001] Deepchord - Lanterns": {
+				"A": {
+					"Red Lantern (Parts 1 & 2)": ["wav", "mp3"]
+				},
+				"D": {
+					"Blue Lantern (Part 2)": ["wav", "mp3"]
+				},
+				"C": {
+					"Blue Lantern (Part 1)": ["wav", "mp3"]
+				},
+				"B": {
+					"Red Lantern (Part 3)": ["wav", "mp3"]
+				}
+			}
+		},
+		"Wax Trax": {
+			"[WAV 004] Radical Chic - In Da Shadows": {
+				"A": {
+					"In Da Shadows": ["wav", "mp3"]
+				},
+				"B2": {
+					"In Da Shadows (Terry Francis Remix)": ["wav", "mp3"]
+				},
+				"B1": {
+					"The Shadows Wild": ["wav", "mp3"]
+				}
+			}
+		},
+		"Classic": {
+			"[CMC 083] Downtime, Turn Around And Go Backwards": {
+				"B1": {
+					"Jean's Train Of Thought": ["wav", "mp3"]
+				},
+				"A": {
+					"Downtime, Turn Around And Go Backwards": ["wav", "mp3"]
+				},
+				"B2": {
+					"Jean's Afterthought": ["wav", "mp3"]
+				}
+			}
+		},
+		"Mute": {
+			"Trans Slovenia Express - Volume 2 The Club Mixes": {
+				"B2": {
+					"Moob - Telephone Call": ["wav", "mp3"]
+				},
+				"A2": {
+					"Torul - It's More Fun To Compute": ["wav", "mp3"]
+				},
+				"A1": {
+					"Laibach - Bruderschaft": ["wav", "mp3"]
+				},
+				"B1": {
+					"Alenia - Home Computer": ["wav", "mp3"]
+				}
+			},
+			"Depeche Mode - Policy Of Truth": {
+				"B2": {
+					"Kaleid (When Worlds Mix)": ["wav", "mp3"]
+				},
+				"B1": {
+					"Policy Of Truth (Capitol Mix)": ["wav", "mp3"]
+				},
+				"A": {
+					"Policy Of Truth (Beat Box)": ["wav", "mp3"]
+				}
+			}
+		},
+		"Winding Road Records": {
+			"[ROAD 010] Vincenzo - What It Is & What It Ain't": {
+				"A1": {
+					"What Is It All About?": ["wav", "mp3"]
+				},
+				"B2": {
+					"The City": ["wav", "mp3"]
+				},
+				"B1": {
+					"The Rising": ["wav", "mp3"]
+				},
+				"A2": {
+					"Moodkinda": ["wav", "mp3"]
+				}
+			}
+		},
+		"No Label": {
+			"NAD - Distant Drums : Sphere": {
+				"A": {
+					"Distant Drums": ["wav", "mp3"]
+				}
+			}
+		},
+		"Ugly Music": {
+			"[UGM 011] D-Ren 1 - Brothers And Sisters": {
+				"B": {
+					"Email (Parts 1&2)": ["wav", "mp3"]
+				},
+				"A": {
+					"Female": ["wav", "mp3"]
+				}
+			}
+		},
+		"Tone Dropout": {
+			"[TD 003] Tone Dropout Vol 3": {
+				"B1": {
+					"Dawl - Telepath": ["wav", "mp3"]
+				},
+				"A2": {
+					"DJPC - Acid Mundae": ["wav", "mp3"]
+				},
+				"B2": {
+					"Dawl - Freestylin": ["wav", "mp3"]
+				},
+				"A1": {
+					"The He-Men - 3 Hours": ["wav", "mp3"]
+				}
+			}
+		},
+		"Strange Fruit": {
+			"[SFPS 071] A Guy Called Gerald - The Peel Sessions": {
+				"B1": {
+					"Emotions Electric": ["wav", "mp3"]
+				},
+				"A1": {
+					"Time Waits For No Man": ["wav", "mp3"]
+				},
+				"A2": {
+					"Rockin' Ricki": ["wav", "mp3"]
+				}
+			}
+		},
+		"Warp Records": {
+			"DSR - Miami": {
+				"A2": {
+					"Exhume": ["wav", "mp3"]
+				},
+				"AA2": {
+					"Babaloo": ["wav", "mp3"]
+				},
+				"AA1": {
+					"We're Going Deep": ["wav", "mp3"]
+				},
+				"A1": {
+					"Trust City": ["wav", "mp3"]
+				}
+			},
+			"The Other People Place - Lifestyles Of The Laptop Cafe\u0301": {
+				"B2": {
+					"You Said You Want Me": ["wav", "mp3"]
+				},
+				"C2": {
+					"Running From Love": ["wav", "mp3"]
+				},
+				"A2": {
+					"It's Your Love": ["wav", "mp3"]
+				},
+				"D1": {
+					"Lifestyles Of The Casual": ["wav", "mp3"]
+				},
+				"B1": {
+					"Moonlight Rendezvous": ["wav", "mp3"]
+				},
+				"A1": {
+					"Eye Contact": ["wav", "mp3"]
+				},
+				"C1": {
+					"Let Me Be Me": ["wav", "mp3"]
+				},
+				"D2": {
+					"Sunrays": ["wav", "mp3"]
+				}
+			},
+			"Two Lone Swordsmen - A Bag Of Blue Sparks": {
+				"B": {
+					"Gay Spunk": ["wav", "mp3"]
+				},
+				"A": {
+					"Sticky": ["wav", "mp3"]
+				}
+			}
+		},
+		"Crayon": {
+			"[crayon 014] Mark Ambrose - Destiny Angel": {
+				"D1": {
+					"Robots": ["wav", "mp3"]
+				},
+				"C1": {
+					"Ghosts In Space": ["wav", "mp3"]
+				},
+				"C2": {
+					"Krafty Action": ["wav", "mp3"]
+				},
+				"A1": {
+					"Destiny Angel": ["wav", "mp3"]
+				},
+				"B1": {
+					"Far Spirit": ["wav", "mp3"]
+				}
+			}
+		},
+		"Scopex": {
+			"[SX 003] Pollon - Electratech": {
+				"A2": {
+					"Lonely Planet": ["wav", "mp3"]
+				},
+				"B3": {
+					"Xtro": ["wav", "mp3"]
+				},
+				"B2": {
+					"Lost Souls (Mix)": ["wav", "mp3"]
+				},
+				"A1": {
+					"Lost Souls": ["wav", "mp3"]
+				},
+				"B1": {
+					"Intro": ["wav", "mp3"]
+				}
+			},
+			"[SX 001] Simulant - Simm City": {
+				"A2": {
+					"Musical Box": ["wav", "mp3"]
+				},
+				"B1": {
+					"Wav. Form": ["wav", "mp3"]
+				},
+				"A1": {
+					"New Machines": ["wav", "mp3"]
+				},
+				"B2": {
+					"Wav. Form (Mix)": ["wav", "mp3"]
+				}
+			},
+			"[SX 002] Simulant - Out Of The Ether": {
+				"A1": {
+					"Knife Edge": ["wav", "mp3"]
+				},
+				"B2": {
+					"Access Future Audio (Mix)": ["wav", "mp3"]
+				},
+				"A2": {
+					"Spectre": ["wav", "mp3"]
+				},
+				"B1": {
+					"Access Future Audio": ["wav", "mp3"]
+				}
+			}
+		},
+		"Moon Music": {
+			"[MOON 002] Paul Hester - Millennium : Days Gone By": {
+				"B": {
+					"Days Gone By": ["wav", "mp3"]
+				},
+				"A": {
+					"Millennium": ["wav", "mp3"]
+				}
+			}
+		},
+		"B12": {
+			"[B12 011] Stasis - Point Of No Return!": {
+				"A2": {
+					"Funky Purple Hotpants.....": ["wav", "mp3"]
+				},
+				"A1": {
+					"Point Of No Return": ["wav", "mp3"]
+				},
+				"B2": {
+					"Questions For Vanmannan": ["wav", "mp3"]
+				},
+				"B1": {
+					"I Think It's In Here!": ["wav", "mp3"]
+				}
+			},
+			"[B12 015] B12 - Practopia": {
+				"A1": {
+					"Practopia": ["wav", "mp3"]
+				},
+				"B3": {
+					"Ecliptic": ["wav", "mp3"]
+				},
+				"B1": {
+					"New Age": ["wav", "mp3"]
+				},
+				"A2": {
+					"Solitude": ["wav", "mp3"]
+				},
+				"B2": {
+					"Deluge": ["wav", "mp3"]
+				}
+			}
+		},
+		"Deep End Recordings": {
+			"[DER 001] Relative Progress - Illustrated Primer EP": {
+				"A2": {
+					"Getting There": ["wav", "mp3"]
+				},
+				"C1": {
+					"Tunnel Vision": ["wav", "mp3"]
+				},
+				"D1": {
+					"Heart 'N' Soul": ["wav", "mp3"]
+				},
+				"B2": {
+					"Panic": ["wav", "mp3"]
+				},
+				"D2": {
+					"Flashes": ["wav", "mp3"]
+				},
+				"B1": {
+					"The Onlookers Chant": ["wav", "mp3"]
+				},
+				"A1": {
+					"New Horizons": ["wav", "mp3"]
+				},
+				"C2": {
+					"E's Theory": ["wav", "mp3"]
+				}
+			}
+		},
+		"Schatrax": {
+			"[SCHATLP 001] Schatrax - Stamp Collecting": {
+				"B3": {
+					"Mispent Years": ["wav", "mp3"]
+				},
+				"F2": {
+					"Aliena's Journey": ["wav", "mp3"]
+				},
+				"E2": {
+					"Overcome": ["wav", "mp3"]
+				},
+				"E1": {
+					"Keep On Loving": ["wav", "mp3"]
+				},
+				"D2": {
+					"Champagne Dancer": ["wav", "mp3"]
+				},
+				"B2": {
+					"Tramp": ["wav", "mp3"]
+				},
+				"F3": {
+					"Sunshine": ["wav", "mp3"]
+				},
+				"C1": {
+					"First Heartbeat": ["wav", "mp3"]
+				},
+				"C2": {
+					"You Don't Act The Same": ["wav", "mp3"]
+				},
+				"F1": {
+					"To The Heavens": ["wav", "mp3"]
+				},
+				"D1": {
+					"Restless Nights": ["wav", "mp3"]
+				},
+				"B1": {
+					"Strings": ["wav", "mp3"]
+				},
+				"A2": {
+					"I Hold You Precious": ["wav", "mp3"]
+				},
+				"A1": {
+					"Four Feather Funk": ["mp3"]
+				}
+			}
+		},
+		"Likemind": {
+			"[LM 001] Stasis + Nuron - Likemind 01": {
+				"A2": {
+					"Stasis - Belters Theme": ["wav", "mp3"]
+				},
+				"A6": {
+					"Nuron - For Further Information": ["wav", "mp3"]
+				},
+				"A5": {
+					"Nuron - Electric Arc": ["wav", "mp3"]
+				},
+				"A1": {
+					"Stasis - Funky Purple Hotpants From The Planet Disco": ["wav", "mp3"]
+				},
+				"A4": {
+					"Nuron - Madam 6": ["wav", "mp3"]
+				},
+				"A3": {
+					"Stasis - Artifax": ["wav", "mp3"]
+				}
+			},
+			"[LM 004] Likemind 04": {
+				"A1": {
+					"Nuron - Eau Rouge": ["wav", "mp3"]
+				},
+				"B2": {
+					"As One - Light": ["wav", "mp3"]
+				},
+				"B1": {
+					"Elegy - Flights Of Fantasy": ["wav", "mp3"]
+				},
+				"A2": {
+					"Nuron - Slipstream": ["wav", "mp3"]
+				}
+			}
+		},
+		"Version": {
+			"[VERSION 004] Swag - Diversions Part One": {
+				"B2": {
+					"Lovestruck (Soul Parlour Remix)": ["wav", "mp3"]
+				},
+				"B1": {
+					"Lovestruck": ["wav", "mp3"]
+				},
+				"A1": {
+					"Fantasy (80's Late Night Fanta Dub)": ["wav", "mp3"]
+				},
+				"A2": {
+					"Metroride (One Way Trip)": ["wav", "mp3"]
+				}
+			}
+		},
+		"Evolution": {
+			"[EVO 001] Dr. Timothy Leary Meets The Grid - Origins Of Dance": {
+				"A": {
+					"Origins Of Dance (Electronic Future Mix)": ["wav", "mp3"]
+				},
+				"B": {
+					"Origins Of Dance (Hi-Tec Pagan Mix)": ["wav", "mp3"]
+				}
+			}
+		},
+		"Trelik": {
+			"[TR 032] Ion Ludwig - Rolling Drama LP": {
+				"A": {
+					"Full Answers": ["wav", "mp3"]
+				},
+				"B1": {
+					"Modern MIssing Mood": ["wav", "mp3"]
+				},
+				"D": {
+					"Sparse Hypnotimes": ["wav", "mp3"]
+				},
+				"B2": {
+					"Le Imagen": ["wav", "mp3"]
+				},
+				"C": {
+					"Felt Like Klaring Space": ["wav", "mp3"]
+				}
+			}
+		},
+		"Deep Medi Musik": {
+			"[MEDI 007] Silkie - Hooby": {
+				"D": {
+					"I Sed": ["wav", "mp3"]
+				},
+				"C": {
+					"Hooby": ["wav", "mp3"]
+				}
+			},
+			"[MEDI 007] Quest - The Seafront": {
+				"B": {
+					"Deep Inside": ["wav", "mp3"]
+				},
+				"A": {
+					"The Seafront": ["wav", "mp3"]
+				}
+			}
+		},
+		"Peacefrog Records": {
+			"[PF 065] Gemini - On The North Star With Gemini": {
+				"B2": {
+					"X": ["wav", "mp3"]
+				},
+				"A1": {
+					"Snow Drop": ["wav", "mp3"]
+				},
+				"A2": {
+					"Day Dreaming": ["wav", "mp3"]
+				},
+				"B1": {
+					"A Blue Night": ["wav", "mp3"]
+				}
+			}
+		},
+		"Mo Love Records": {
+			"[MOLR 001] Alien Of Love - Alien Of Love": {
+				"A": {
+					"Alien Of Love (12\" Dance Mix)": ["wav", "mp3"]
+				},
+				"B1": {
+					"Alien Of Love (7\" Radio Edit)": ["wav", "mp3"]
+				},
+				"B2": {
+					"Alien Of Love (Instrumental)": ["wav", "mp3"]
+				}
+			}
+		},
+		"Ringrose Recordings": {
+			"[RING 001] Mark Nicholas O. - Low End Theory Pt.1": {
+				"B1": {
+					"Dark 'n' Deep": ["mp3"]
+				},
+				"B2": {
+					"Sex 4 Daze": ["mp3"]
+				},
+				"A1": {
+					"Calico Vibe": ["mp3"]
+				},
+				"A2": {
+					"Deep Groove": ["mp3"]
+				}
+			}
+		},
+		"Cide": {
+			"[CIDE 001] Max - Pull Thy Boots": {
+				"B2": {
+					"Dawn": ["wav", "mp3"]
+				},
+				"B1": {
+					"Moove": ["wav", "mp3"]
+				},
+				"A1": {
+					"Pull Thy Boots": ["wav", "mp3"]
+				}
+			}
+		}
+	},
+	"Romania": {
+		"[arpiar]": {
+			"[rpr 005] Jurnal De Bord EP": {
+				"A2": {
+					"Cristi Cons - Nutatia": ["mp3"]
+				},
+				"B2": {
+					"Kozonak - Vorbeamsterdam": ["mp3"]
+				},
+				"B1": {
+					"Praslea - Jurnal De Bord": ["mp3"]
+				},
+				"A1": {
+					"Afumati - Ne Cunoastem": ["mp3"]
+				}
+			},
+			"[rpr 009] Dan Andrei - Prima In Cerc Are EP": {
+				"B": {
+					"Trebuie Da, Prima Incercare": ["wav", "mp3"]
+				},
+				"A": {
+					"Double Deez": ["wav", "mp3"]
+				}
+			}
+		},
+		"Metereze": {
+			"[MTRZ 011] Arapu - Anthology EP": {
+				"B1": {
+					"Modular Jam": ["wav", "mp3"]
+				},
+				"B2": {
+					"Shuffle": ["wav", "mp3"]
+				},
+				"A1": {
+					"Committed": ["wav", "mp3"]
+				},
+				"A2": {
+					"Wave Hat": ["wav", "mp3"]
+				}
+			}
+		}
+	},
+	"Italy": {
+		"Timeless": {
+			"[TL 003] Evan Baggs - Untitled": {
+				"A": {
+					"All Dry": ["wav", "mp3"]
+				},
+				"B1": {
+					"Bqe": ["wav", "mp3"]
+				},
+				"B2": {
+					"With Awareness": ["wav", "mp3"]
+				}
+			}
+		},
+		"Elettronica Romana": {
+			"[ER 001] Donato Dozzy, Giorgio Gigli - Chiki Disco EP": {
+				"B": {
+					"Chiki Disco (Donato Dozzy Acidic Version)": ["mp3"]
+				},
+				"A": {
+					"Chiki Disco (Main Version)": ["mp3"]
+				}
+			}
+		},
+		"Random Electronic": {
+			"[RND 001] Random Boys - Random Electronic Vol. 01": {
+				"B2": {
+					"Chikken": ["wav", "mp3"]
+				},
+				"A1": {
+					"Count Down": ["wav", "mp3"]
+				},
+				"A2": {
+					"Bit Energise": ["wav", "mp3"]
+				},
+				"B1": {
+					"You Can Call Me": ["wav", "mp3"]
+				}
+			}
+		}
+	},
+	"Denmark": {
+		"Dahlia": {
+			"DAHLIA 999": {
+				"A2": {
+					"Solah - Saturday 2pm": ["wav", "mp3"]
+				},
+				"B": {
+					"Type X - Gloomy Nights": ["wav", "mp3"]
+				},
+				"A1": {
+					"DJ Ronnie - Roll Upwards": ["wav", "mp3"]
+				}
+			},
+			"DAHLIA 997": {
+				"B1": {
+					"Nopax - Curve & Bend": ["wav", "mp3"]
+				},
+				"A2": {
+					"Solah - Interlude": ["wav", "mp3"]
+				},
+				"A1": {
+					"Nopax - Back On Funk": ["wav", "mp3"]
+				},
+				"B2": {
+					"Type X - Transition One": ["wav", "mp3"]
+				}
+			}
+		},
+		"Regelbau": {
+			"[REGELBAU 003] Warm Regards": {
+				"A1": {
+					"Regelbau - Sun And Steel (Timeman & C.K's Part II)": ["wav", "mp3"]
+				},
+				"A2": {
+					"Optic - Relic": ["wav", "mp3"]
+				},
+				"B2": {
+					"Maizena - Tiny Music (Mix 2)": ["wav", "mp3"]
+				},
+				"B1": {
+					"DJ Sports - Here's Some Universe": ["wav", "mp3"]
+				}
+			}
+		}
+	},
+	"New Zealand": {
+		"Nurture": {
+			"[NUR 002] Clone - Mist": {
+				"2.1": {
+					"Infiltrator": ["mp3"]
+				},
+				"1.1": {
+					"Mist": ["mp3"]
+				},
+				"2.2": {
+					"Beneath The Shadow": ["mp3"]
+				}
+			}
+		}
+	},
+	"Greece": {
+		"Lower Parts": {
+			"[LP 007] DJ Stringray 313 - Cognition": {
+				"A2": {
+					"Dendrite": ["wav", "mp3"]
+				},
+				"A1": {
+					"Acetylcholine": ["wav", "mp3"]
+				},
+				"B1": {
+					"eRbB4": ["wav", "mp3"]
+				},
+				"B2": {
+					"eRbB4 (Kon001 Remix)": ["wav", "mp3"]
+				}
+			}
+		}
+	},
+	"Canada": {
+		"DNH Records": {
+			"[DNH 125] Nick Holder - Habitat Lounge": {
+				"A": {
+					"Rio Blues": ["mp3"]
+				},
+				"B2": {
+					"Inside Your Soul 2003": ["mp3"]
+				},
+				"B1": {
+					"My Dutty Dub": ["mp3"]
+				}
+			}
+		}
+	}
+}
