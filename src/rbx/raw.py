@@ -1,8 +1,11 @@
 import json
 import os
 import time
+from pathlib import Path
 
-stats = {
+from rbx.raw_helpers import log_constructor, raw_err
+
+stats: dict[str, int] = {
     "mp3": 0,
     "wav": 0,
     "countries": 0,
@@ -12,21 +15,23 @@ stats = {
     "deleted": 0,
 }
 
-log = {}
-err = []
+"""
+country: {
+  label: {
+    album: {
+      song_idx: {
+        song_name: [...song_ext]
+      }
+    }
+  }
+}
+"""
+log: dict[str, dict[str, dict[str, dict[str, dict[str, list[str]]]]]] = {}
+
+err: list[str] = []
 
 
-def raw_err(type, path):
-    print(error := f"{type} error: {path}")
-    err.append(error)
-
-
-def raw_stats(keys):
-    for key in keys:
-        stats[key] += 1
-
-
-def raw_logger(data_path):
+def raw_logger(data_path: Path) -> int | str:
     if not (dir := os.getenv("RBX_DIR")):
         return "RBX directory not set"
 
@@ -42,19 +47,19 @@ def raw_logger(data_path):
                 continue
 
             if len(path_seg := in_path.strip().removeprefix(dir).split("/")) != 5:
-                raw_err("path", path_seg)
+                raw_err("path", in_path, err)
                 continue
 
             country, label, album, _, file = path_seg
 
             if len(file_seg := file.rsplit(".", 1)) != 2:
-                raw_err("file", path_seg)
+                raw_err("file", in_path, err)
                 continue
 
             file_name, file_ext = file_seg
 
             if (file_ext := file_ext.lower()) not in ("mp3", "wav"):
-                raw_err("ext", path_seg)
+                raw_err("ext", in_path, err)
                 continue
 
             stats[file_ext] += 1
@@ -65,29 +70,25 @@ def raw_logger(data_path):
             else:
                 song_idx, song_name = song_seg
 
-            work = False
-            if country not in log:
-                log[country] = {label: {album: {song_idx: {song_name: [file_ext]}}}}
-                raw_stats(["countries", "labels", "albums", "songs"])
-                work = True
-            elif label not in log[country]:
-                log[country][label] = {album: {song_idx: {song_name: [file_ext]}}}
-                raw_stats(["labels", "albums", "songs"])
-                work = True
-            elif album not in log[country][label]:
-                log[country][label][album] = {song_idx: {song_name: [file_ext]}}
-                raw_stats(["albums", "songs"])
-                work = True
-            elif song_idx not in log[country][label][album]:
-                log[country][label][album][song_idx] = {song_name: [file_ext]}
-                raw_stats(["songs"])
-                work = True
-            else:
-                log[country][label][album][song_idx][song_name].append(file_ext)
-                work = True
+            curr: dict[str, str] = {
+                "country": country,
+                "label": label,
+                "album": album,
+                "song_idx": song_idx,
+                "song_name": song_name,
+                "file_ext": file_ext,
+            }
 
-            if not work:
-                raw_err("unknown", path_seg)
+            if country not in log:
+                log_constructor(log, curr, "country", stats)
+            elif label not in log[country]:
+                log_constructor(log, curr, "label", stats)
+            elif album not in log[country][label]:
+                log_constructor(log, curr, "album", stats)
+            elif song_idx not in log[country][label][album]:
+                log_constructor(log, curr, "song", stats)
+            else:
+                log_constructor(log, curr, _, stats)
 
     data_path.mkdir(parents=True, exist_ok=True)
 
