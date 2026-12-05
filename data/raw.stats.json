@@ -1,9 +1,8 @@
 {
 	"mp3": 513,
-	"wav": 437,
 	"countries": 16,
 	"labels": 107,
 	"albums": 123,
 	"songs": 513,
-	"deleted": 0
+	"wav": 437
 }

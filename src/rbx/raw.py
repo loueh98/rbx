@@ -1,33 +1,13 @@
 import json
 import os
 import time
+from collections import Counter
 from pathlib import Path
 
 from rbx.raw_helpers import log_constructor, raw_err
 
-stats: dict[str, int] = {
-    "mp3": 0,
-    "wav": 0,
-    "countries": 0,
-    "labels": 0,
-    "albums": 0,
-    "songs": 0,
-    "deleted": 0,
-}
-
-"""
-country: {
-  label: {
-    album: {
-      song_idx: {
-        song_name: [...song_ext]
-      }
-    }
-  }
-}
-"""
+stats = Counter()
 log: dict[str, dict[str, dict[str, dict[str, dict[str, list[str]]]]]] = {}
-
 err: list[str] = []
 
 
@@ -43,7 +23,7 @@ def raw_logger(data_path: Path) -> int | str:
 
             if filename == ".DS_Store":
                 os.remove(in_path)
-                stats["deleted"] += 1
+                stats["removed"] += 1
                 continue
 
             if len(path_seg := in_path.strip().removeprefix(dir).split("/")) != 5:
