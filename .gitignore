@@ -1,0 +1,22 @@
+# build output
+dist
+*.tsbuildinfo
+
+# caches
+.tanstack
+.turbo
+
+# db
+*.sqlite
+*.sqlite-*
+
+# dependencies
+node_modules
+
+# env
+.env
+.env.*
+!.env.example
+
+# os
+.DS_Store
