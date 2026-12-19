@@ -15,7 +15,7 @@
       "server/"
     ],
     "catalog": {
-      "@types/bun": "^1.4.5",
+      "@types/bun": "^1.5.0",
       "@types/react": "^19.3.4",
       "@types/react-dom": "^19.3.0",
       "lucide-react": "^1.94.0",
